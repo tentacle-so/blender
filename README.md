@@ -2,6 +2,13 @@
 
 Lets a [tentacle](https://tentacle.so) agent build 3D scenes and renders with **your own Blender 5.x**, headless: it writes a `bpy` script, runs it with `blender -b`, looks at the render, fixes what is wrong, and shows you the final PNG in the session (on the terminal, the phone and the web).
 
+
+<p align="center">
+  <img src="media/v8-render.jpg" alt="A V8 engine block with red valve covers, rendered by Blender from a script the agent wrote" width="49%">
+  <img src="media/v8-animation.gif" alt="The same kind of V8 animated: crankshaft turning, pistons and rods moving" width="49%">
+</p>
+<p align="center"><sub>Both made by a local model (Qwen4 35B-A3B) through tentacle with this skill, from one Italian prompt each: «fammi in Blender un motore V8» and «anima il V8: l'albero motore gira e i pistoni salgono e scendono». No hand edits. <a href="media/v8-animation.mp4">MP4 of the animation</a>.</sub></p>
+
 ```sh
 tentacle package install https://github.com/tentacle-so/blender
 ```
